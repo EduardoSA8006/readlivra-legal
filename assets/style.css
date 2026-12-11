@@ -1,0 +1,61 @@
+:root {
+  --bg: #0e1016;
+  --surface: #161922;
+  --text: #e8eaf0;
+  --muted: #9aa3b2;
+  --accent: #5685fa;
+  --border: #232838;
+  --maxw: 760px;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f5f6f8; --surface: #ffffff; --text: #1b1f2a;
+    --muted: #5c616b; --accent: #2e6cf6; --border: #e2e5eb;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 40px 22px 80px; }
+header.site {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+header.site .inner {
+  max-width: var(--maxw); margin: 0 auto; padding: 18px 22px;
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+header.site .brand { font-weight: 700; font-size: 1.1rem; }
+header.site nav { margin-left: auto; display: flex; gap: 18px; }
+header.site nav a { color: var(--muted); text-decoration: none; font-size: .92rem; }
+header.site nav a:hover, header.site nav a.active { color: var(--accent); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2 { font-size: 1.18rem; margin: 34px 0 10px; }
+h3 { font-size: 1rem; margin: 22px 0 6px; }
+.updated { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
+.lead {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 18px; margin: 20px 0;
+}
+a { color: var(--accent); }
+ul { padding-left: 1.25rem; }
+li { margin: 4px 0; }
+code { background: var(--surface); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
+footer.site {
+  border-top: 1px solid var(--border); color: var(--muted);
+  font-size: .85rem; text-align: center; padding: 28px 22px;
+}
+.card-links { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; margin-top: 26px; }
+@media (max-width: 560px) { .card-links { grid-template-columns: 1fr; } }
+.card-links a {
+  display: block; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; text-decoration: none; color: var(--text);
+}
+.card-links a:hover { border-color: var(--accent); }
+.card-links strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
+.card-links span { color: var(--muted); font-size: .9rem; }
